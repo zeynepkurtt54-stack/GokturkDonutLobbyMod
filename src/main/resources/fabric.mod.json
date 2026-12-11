@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "gokturkdonutlobby",
+  "version": "${version}",
+  "name": "Gokturk Donut Lobby Mod",
+  "description": "Onunde detayli Donut Lobby ve arkasinda bloklardan GokturkSMP yazisi olusturur.",
+  "authors": ["Gokturk"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.gokturk.lobby.GokturkDonutLobbyMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
